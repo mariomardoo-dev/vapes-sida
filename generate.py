@@ -80,15 +80,9 @@ FLAVORS_80K = [
 ]
 
 # Smaker som är SLUT (slutsålda) – visas överstrukna med rött
-SOLD_OUT_80K = {
-    "Magic Love · Kiwi Passion Fruit Guava · Dragonfruit Raspberry · Lemon Lime",
-    "Strawberry Banana · Strawberry Kiwi · Strawberry Watermelon · Strawberry Ice",
-    "Watermelon Ice · Peach Mango · Lady Killer · Strawberry Red Bull",
-    "Grape Burst · Blueberry Sour Raspberry · Strawberry Raspberry Cherry Ice · Cherry Ice",
-    "Blueberry On Ice · Pineapple Lemonade · Peach Mango Watermelon · Blue Razz Cherry",
-    "Grape Gummy Bear · Blueberry Hubba Bubba · Watermelon Bubblegum · Skittles",
-    "Cola Lime · Cherry Cola · Dr Blue · Strawberry Grape",
-}
+# Alla 80k-blandningar är slut UTOM mentol-blandningen
+MENTHOL_80K = "Fresh Menthol Mojito · Pink Lemonade · Cool Mint · Mint Watermelon"
+SOLD_OUT_80K = set(FLAVORS_80K) - {MENTHOL_80K}
 
 # 7k RandM – smaker (siffror i källan ignorerade)
 FLAVORS_7K = [
